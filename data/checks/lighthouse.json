@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-25",
  "results": [
   {
    "path": "/",
@@ -51,7 +51,7 @@
   },
   {
    "path": "/de/blog/osha-bedeutung",
-   "performance": 97,
+   "performance": 98,
    "accessibility": 100,
    "mobile": true
   },
